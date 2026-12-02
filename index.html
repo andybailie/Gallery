@@ -1333,8 +1333,10 @@
         buildXRController(0);
         buildXRController(1);
 
+       let vrHeightOffset = 2; // Meters above (+) or below (-) real-world floor height
+
         renderer.xr.addEventListener('sessionstart', () => {
-            playerRig.position.y = 0;
+            playerRig.position.y = vrHeightOffset;
         });
         renderer.xr.addEventListener('sessionend', () => {
             playerRig.position.y = 0;
