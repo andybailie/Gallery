@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Courier+Prime:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
     
-    <!-- Import Map fixes VRButton and XRControllerModelFactory bare 'three' module import error -->
+    <!-- Import Map fixes VRButton bare 'three' module import error -->
     <script type="importmap">
         {
             "imports": {
@@ -134,11 +134,11 @@
     <div id="ui-overlay">
         <span class="gallery-title">Voices of Recovery</span>
         <div class="ui-hint">
-- <strong>Walk:</strong> WASD, Arrows, D-Pad, L-Stick<br>
-- <strong>Look/Turn:</strong> Drag or R-Stick<br>
-- <strong>View:</strong> Click or Trigger picture<br>
-- <strong>Next:</strong> Click or Trigger <strong>→</strong><br>
-- <strong>Audio:</strong> Walk near, Click or Trigger
+- <strong>Walk:</strong> WASD, Arrows, D-Pad<br>
+- <strong>Look:</strong> Click & Drag<br>
+- <strong>View:</strong> Click framed picture<br>
+- <strong>Next:</strong> Click <strong>→</strong> below frame<br>
+- <strong>Audio:</strong> Walk near or <strong>3D Listen</strong>
         </div>
     </div>
 
@@ -163,7 +163,6 @@
     <script type="module">
         import * as THREE from 'three';
         import { VRButton } from 'three/addons/webxr/VRButton.js';
-        import { XRControllerModelFactory } from 'three/addons/webxr/XRControllerModelFactory.js';
 
         // ==========================================
         // 0. ROOM SURFACE JPG TEXTURE CONFIGURATION
@@ -190,7 +189,7 @@
             },
             {
                 image: "images/Roots.jpg",
-                text: "Lend Me Your Ears\n\nMost of my adult life so far has been the best of times and also the worst of times. Living in a bubble, carefree, unambitious, uninspired, day-to-day existing, time sapping, a draining path where alcohol came first. I had a cavalier mind about it – putting alcohol before my family relations, mental health, physical health, safety and shelter.\n\nI grew up with addiction in my family, I seen it young but never thought that it would affect my life. Soon I realised that I was repeating the behaviour and becoming even worse.\n\nI didn’t care if I was living in a room or in a bedsit with no windows, as long as I could jam the door locked. It was like I’d rather be nowhere else at times. I thought ‘this is the best I can be today and that is good enough\". Living in the pools you forget about the sea. Drinking became something I just didn’t look forward to anymore - more like something I needed. I became controlled by it and life became unmanageable. My self-care, well-being, functionality, all withered away.\n\nMy drinking went beyond social drinking – drink before, drink during and drink after. I was highly strung, irritable and agitated. What you are not changing, you are choosing and sometimes repeated mistakes become a choice. I thought I could control my drinking. Truth is, I couldn’t. I tried managing it, negotiating with it, outsmarting it but I always lost.\n\nSobriety didn’t truly start for me until I finally realised I had to walk away. Being sober is the choice to stop the behaviour that leads there.\n\nSober isn’t boring;\nSober is remembering every laugh;\nSober is waking up without guilt;\nSober is building the life you were scared to dream about;\nMy changes haven’t always been permanent but the change I want is.",
+                text: "Lend Me Your Ears\n\nMost of my adult life so far has been the best of times and also the worst of times. Living in a bubble, carefree, un-ambitious, uninspired, day-to-day existing, time sapping, a draining path where alcohol came first. I had a cavalier mind about it – putting alcohol before my family relations, mental health, physical health, safety and shelter.\n\nI grew up with addiction in my family, I seen it young but never thought that it would affect my life. Soon I realised that I was repeating the behaviour and becoming even worse.\n\nI didn’t care if I was living in a room or in a bedsit with no windows, as long as I could jam the door locked. It was like I’d rather be nowhere else at times. I thought ‘this is the best I can be today and that is good enough\". Living in the pools you forget about the sea. Drinking became something I just didn’t look forward to anymore - more like something I needed. I became controlled by it and life became unmanageable. My self-care, well-being, functionality, all withered away.\n\nMy drinking went beyond social drinking – drink before, drink during and drink after. I was highly strung, irritable and agitated. What you are not changing, you are choosing and sometimes repeated mistakes become a choice. I thought I could control my drinking. Truth is, I couldn’t. I tried managing it, negotiating with it, outsmarting it but I always lost.\n\nSobriety didn’t truly start for me until I finally realised I had to walk away. Being sober is the choice to stop the behaviour that leads there.\n\nSober isn’t boring;\nSober is remembering every laugh;\nSober is waking up without guilt;\nSober is building the life you were scared to dream about;\nMy changes haven’t always been permanent but the change I want is.",
                 audio: "audio/lend ears.m4a"
             },
             {
@@ -230,12 +229,12 @@
             },
             {
                 image: "images/Mybench.jpg",
-                text: "My Bench\n\n\nYes that’s my bench, its where I lay my head,\nit’s not very comfortable but to me it’s bed.\nIt’s not the prettiest my bench, paint cracked and rusted through,\n sure I’ll not be here long so for now it will do.\n\n\nI lay here some nights staring at the stars,\n counting the months I’ve been here, I used to count just the hours.\nEvery morning the people come and take my bench away,\n they sit there with their coffee while the children go and play.\n\n\nIt’s then I hide out of site so no-one knows my fate,\ncounting down the hours till the warden locks the gate.\nThat’s when I get my bench back, my bed for the night,\nthough most nights I just lie awake yearning for daylight.\n\n\nThere’s nights I do sleep and dream here in the park,\nI dream to no longer be afraid hiding in the dark.\nYes that’s my bench, it’s where I lay my head,\nI’m not asking for much, I just want my own bed.",
+                text: "My Bench\n\n\nYes that’s my bench, its where I lay my head,\nit’s not very comfortable but to me it’s bed.\nIt’s not the prettiest my bench, paint cracked and rusted through,\n sure I’ll not be here long so for now it will do.\n\n\nI lay here some nights staring at the stars,\n counting the months I’ve been here, I used to count just the hours.\nEvery morning the people come and take my bench away,\n they sit there with their coffee while the children go and play.\n\n\nIt’s then I hide out of site so no-one knows my fate,\ncounting down the hours till the ward locks the gate.\nThat’s when I get my bench back, my bed for the night,\nthough most nights I just lie awake yearning for daylight.\n\n\nThere’s nights I do sleep and dream here in the park,\nI dream to no longer be afraid hiding in the dark.\nYes that’s my bench, it’s where I lay my head,\nI’m not asking for much, I just want my own bed.",
                 audio: "audio/my bench.m4a"
             },
             {
                 image: "images/Locked.jpg",
-                text: "Addiction — Flip The Mindset\n\n\nDon’t look back with anger, look at the part you played. Don’t look back at the episodes and search for someone to blame. Don’t entertain those childish perceptions as they are only made up. Come away from those playground antics - these outrageous behaviours from adolescence must be left behind.\n\nThe world we built in our mind must be dismantled. The walls we built for our own protection must come down. Free our minds of addiction or it’s a lifetime of contradiction. “He did this”, “she did that” has to go. \n\nCommon ground has to be found or in this world you will surely drown. Learn to forgive oneself or we will end up on the shelf. \n\nWe must fix steps to let go or past pain will only grow.\n\n\nPity parties must ebb away or one day out you go with nowhere to stay. You have to go within to flow out of your trauma or you’re in for a life of drama. \n\nAsk for help to break that pride or you’ll be in for a rough ride. \n\nSay cheerio to our ego for not everything has to be known. \n\nTrust the process and believe me, it’s great without the stress.",
+                text: "Addiction — Flip The Mindset\n\n\nDon’t look back with anger, look at the part you played. Don’t look back at the episodes and search for someone to blame. Don’t entertain those childish perceptions as they are only made up. Come away from those playground antics - these outrageous behaviours from adolescence must be left behind.\n\n\nThe world we built in our mind must be dismantled. The walls we built for our own protection must come down. Free our minds of addiction or it’s a lifetime of contradiction. “He did this”, “she did that” has to go. Common ground has to be found or in this world you will surely drown. Learn to forgive oneself or we will end up on the shelf. We must fix steps to let go or past pain will only grow.\n\n\nPity parties must ebb away or one day out you go with nowhere to stay. You have to go within to flow out of your trauma or you’re in for a life of drama. Ask for help to break that pride or you’ll be in for a rough ride. Say cheerio to our ego for not everything has to be known. Trust the process and believe me, it’s great without the stress.",
                 audio: "audio/flip the mindset.m4a"
             },
             {
@@ -256,13 +255,13 @@
         ];
 
         // ==========================================
-        // 2. SCENE SETUP, PLAYER RIG & QUEST 3 XR
+        // 2. SCENE SETUP & PLAYER RIG
         // ==========================================
         const scene = new THREE.Scene();
         scene.background = new THREE.Color(0x16161d); 
 
         const playerRig = new THREE.Group();
-        playerRig.position.set(0, 0, -5.2); 
+        playerRig.position.set(0, 1.2, 4.2); 
         scene.add(playerRig);
 
         const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
@@ -785,9 +784,6 @@
             return tex;
         }
 
-        const introTexIdle = createIntroCardTexture(false);
-        const introTexPlaying = createIntroCardTexture(true);
-
         const introBtnGroup = new THREE.Group();
 
         const introBtnMesh = new THREE.Mesh(
@@ -801,7 +797,7 @@
         introBtnMesh.userData = { isIntroButton: true };
 
         const introCardMat = new THREE.MeshBasicMaterial({
-            map: introTexIdle,
+            map: createIntroCardTexture(false),
             transparent: true
         });
         const introCardMesh = new THREE.Mesh(
@@ -863,7 +859,7 @@
                 const nextArrowGeo = new THREE.PlaneGeometry(0.96, 0.48);
                 const nextArrowMat = new THREE.MeshBasicMaterial({ map: nextArrowTex, transparent: true });
                 const nextArrowMesh = new THREE.Mesh(nextArrowGeo, nextArrowMat);
-                nextArrowMesh.position.set(-1.85, -2, 0.04);
+                nextArrowMesh.position.set(-1.85, -1.92, 0.04);
                 stationGroup.add(nextArrowMesh);
 
                 const plaqueGroup = new THREE.Group();
@@ -971,18 +967,21 @@
         function createSimpleFern() {
             const fern = new THREE.Group();
 
+            // Terracotta-toned ceramic pot
             const potGeo = new THREE.CylinderGeometry(0.36, 0.25, 0.58, 18);
             const potMat = new THREE.MeshStandardMaterial({ color: 0x5c4738, roughness: 0.8 });
             const pot = new THREE.Mesh(potGeo, potMat);
             pot.position.y = 0.29;
             fern.add(pot);
 
+            // Dark potting soil inside the rim
             const soilGeo = new THREE.CylinderGeometry(0.33, 0.33, 0.04, 16);
             const soilMat = new THREE.MeshStandardMaterial({ color: 0x261d17, roughness: 0.95 });
             const soil = new THREE.Mesh(soilGeo, soilMat);
             soil.position.y = 0.56;
             fern.add(soil);
 
+            // Tapered, arched fern frond geometry anchored at its base
             function createFrondGeometry(length, width, arch) {
                 const segsY = 7;
                 const geo = new THREE.PlaneGeometry(width, length, 2, segsY);
@@ -992,8 +991,10 @@
                 for (let i = 0; i < pos.count; i++) {
                     const y = pos.getY(i);
                     const t = y / length;
+                    // Taper toward base and pointed tip
                     const taper = Math.sin(Math.pow(t, 0.72) * Math.PI);
                     pos.setX(i, pos.getX(i) * (0.18 + 0.82 * taper));
+                    // Gentle outward arch along the blade
                     pos.setZ(i, Math.pow(t, 1.8) * arch);
                 }
                 geo.computeVertexNormals();
@@ -1011,6 +1012,7 @@
                 side: THREE.DoubleSide
             });
 
+            // Inner upright fronds, middle arching fronds, and outer spreading fronds
             const rings = [
                 { count: 5, length: 0.68, width: 0.18, tilt: 0.30, arch: 0.14, y: 0.54, mat: brightLeafMat, phase: 0.2 },
                 { count: 8, length: 0.86, width: 0.22, tilt: 0.68, arch: 0.26, y: 0.52, mat: darkLeafMat,   phase: 0.5 },
@@ -1047,7 +1049,6 @@
             bench.position.set(x, 0, z);
             bench.rotation.y = rotY;
             scene.add(bench);
-            colliders.push({ x, z, radius: 1.45 });
         });
 
         const fernLocations = [
@@ -1061,7 +1062,6 @@
             const fern = createSimpleFern();
             fern.position.set(x, 0, z);
             scene.add(fern);
-            colliders.push({ x, z, radius: 0.85 });
         });
 
         // ==========================================
@@ -1085,7 +1085,7 @@
 
         function syncAudioUI() {
             const introPlaying = !introAudio.paused;
-            introCardMat.map = introPlaying ? introTexPlaying : introTexIdle;
+            introCardMat.map = createIntroCardTexture(introPlaying);
             introCardMat.needsUpdate = true;
 
             let anyStationPlaying = false;
@@ -1184,9 +1184,6 @@
 
             for (const station of exhibitStations) {
                 const dist = playerPos.distanceTo(station.group.position);
-                if (dist > triggerDistance + 1.5) {
-                    station.manuallyPaused = false;
-                }
                 if (dist < triggerDistance && dist < minDistance) {
                     minDistance = dist;
                     closestStation = station;
@@ -1211,12 +1208,11 @@
         }
 
         // ==========================================
-        // 7. CONTROLS, VIEW FOCUS, RAYCASTER & QUEST 3 XR
+        // 7. CONTROLS, VIEW FOCUS & 3D RAYCASTER
         // ==========================================
         const moveState = { forward: false, backward: false, left: false, right: false };
         const raycaster = new THREE.Raycaster();
         const pointerNDC = new THREE.Vector2();
-        const tempMatrix = new THREE.Matrix4();
 
         const viewTransition = {
             active: false,
@@ -1239,7 +1235,8 @@
             if (!station) return;
             unlockAudio();
 
-            const localViewPoint = new THREE.Vector3(-0.05, 0, 3);
+            // Closer view centered in front of both framed artwork (x = -1.85) and plaque (x = +1.75)
+            const localViewPoint = new THREE.Vector3(-0.05, 0, 2.75);
             const worldViewPoint = station.group.localToWorld(localViewPoint);
 
             const boundaryLimit = (roomSize / 2) - 1.6;
@@ -1247,6 +1244,7 @@
             worldViewPoint.z = Math.max(-boundaryLimit, Math.min(boundaryLimit, worldViewPoint.z));
             worldViewPoint.y = playerRig.position.y;
 
+            // Unrotated playerRig faces -Z; align -Z with stationForward (+Z of stationGroup)
             const stationForward = new THREE.Vector3(0, 0, 1).applyAxisAngle(
                 new THREE.Vector3(0, 1, 0),
                 station.group.rotation.y
@@ -1263,82 +1261,6 @@
             const nextIndex = (currentStation.index + 1) % exhibitStations.length;
             focusOnStation(exhibitStations[nextIndex]);
         }
-
-        function handle3DButtonHit(hitObj) {
-            if (!hitObj) return false;
-            if (hitObj.userData.isIntroButton) {
-                toggleIntroAudio();
-                return true;
-            }
-            if (hitObj.userData.nextFromStation) {
-                focusNextStationClockwise(hitObj.userData.nextFromStation);
-                return true;
-            }
-            if (hitObj.userData.station) {
-                toggleStationAudio(hitObj.userData.station);
-                return true;
-            }
-            return false;
-        }
-
-        function triggerRaycastFromSpace(origin, direction) {
-            raycaster.ray.origin.copy(origin);
-            raycaster.ray.direction.copy(direction).normalize();
-
-            const btnHits = raycaster.intersectObjects(interactiveButtons);
-            if (btnHits.length > 0 && btnHits[0].distance < 28) {
-                handle3DButtonHit(btnHits[0].object);
-                return;
-            }
-
-            const frameHits = raycaster.intersectObjects(interactiveFrames);
-            if (frameHits.length > 0 && frameHits[0].distance < 28) {
-                focusOnStation(frameHits[0].object.userData.station);
-            }
-        }
-
-        // Meta Quest 3 Controller Models, Laser Rays & Trigger Clicking
-        const controllerModelFactory = new XRControllerModelFactory();
-
-        function buildXRController(index) {
-            const controller = renderer.xr.getController(index);
-
-            const lineGeo = new THREE.BufferGeometry().setFromPoints([
-                new THREE.Vector3(0, 0, 0),
-                new THREE.Vector3(0, 0, -5)
-            ]);
-            const lineMat = new THREE.LineBasicMaterial({ color: 0xd4af37 });
-            const rayLine = new THREE.Line(lineGeo, lineMat);
-            rayLine.name = 'ray';
-            controller.add(rayLine);
-
-            controller.addEventListener('selectstart', () => {
-                unlockAudio();
-                cancelViewTransition();
-                const origin = new THREE.Vector3().setFromMatrixPosition(controller.matrixWorld);
-                tempMatrix.identity().extractRotation(controller.matrixWorld);
-                const direction = new THREE.Vector3(0, 0, -1).applyMatrix4(tempMatrix);
-                triggerRaycastFromSpace(origin, direction);
-            });
-
-            playerRig.add(controller);
-
-            const grip = renderer.xr.getControllerGrip(index);
-            grip.add(controllerModelFactory.createControllerModel(grip));
-            playerRig.add(grip);
-
-            return controller;
-        }
-
-        buildXRController(0);
-        buildXRController(1);
-
-        renderer.xr.addEventListener('sessionstart', () => {
-            playerRig.position.y = 0;
-        });
-        renderer.xr.addEventListener('sessionend', () => {
-            playerRig.position.y = 0;
-        });
 
         window.addEventListener('keydown', (e) => {
             unlockAudio();
@@ -1370,6 +1292,23 @@
         bindDpadButton('btn-down', 'backward');
         bindDpadButton('btn-left', 'left');
         bindDpadButton('btn-right', 'right');
+
+        function handle3DButtonHit(hitObj) {
+            if (!hitObj) return false;
+            if (hitObj.userData.isIntroButton) {
+                toggleIntroAudio();
+                return true;
+            }
+            if (hitObj.userData.nextFromStation) {
+                focusNextStationClockwise(hitObj.userData.nextFromStation);
+                return true;
+            }
+            if (hitObj.userData.station) {
+                toggleStationAudio(hitObj.userData.station);
+                return true;
+            }
+            return false;
+        }
 
         let isDragging = false;
         let dragDistance = 0;
@@ -1434,70 +1373,9 @@
         // 8. ANIMATION LOOP, COLLISIONS & RESIZE
         // ==========================================
         const clock = new THREE.Clock();
-        const moveSpeed = 6.0;
+        const moveSpeed = 5.0;
         const turnSpeed = 1.6;
         const boundaryLimit = (roomSize / 2) - 1.6;
-
-        function applyMovementBoundsAndCollisions() {
-            playerRig.position.x = Math.max(-boundaryLimit, Math.min(boundaryLimit, playerRig.position.x));
-            playerRig.position.z = Math.max(-boundaryLimit, Math.min(boundaryLimit, playerRig.position.z));
-
-            for (const col of colliders) {
-                const dx = playerRig.position.x - col.x;
-                const dz = playerRig.position.z - col.z;
-                const dist = Math.hypot(dx, dz);
-                if (dist < col.radius && dist > 0.001) {
-                    const overlap = col.radius - dist;
-                    playerRig.position.x += (dx / dist) * overlap;
-                    playerRig.position.z += (dz / dist) * overlap;
-                }
-            }
-        }
-
-        function handleVRControllers(delta) {
-            const session = renderer.xr.getSession();
-            if (!session) return;
-
-            let movedOrTurned = false;
-
-            for (const source of session.inputSources) {
-                if (!source.gamepad) continue;
-                const axes = source.gamepad.axes;
-                const rawX = axes.length > 2 ? axes[2] : (axes[0] || 0);
-                const rawY = axes.length > 3 ? axes[3] : (axes[1] || 0);
-                const stickX = Math.abs(rawX) > 0.15 ? rawX : 0;
-                const stickY = Math.abs(rawY) > 0.15 ? rawY : 0;
-
-                if (stickX !== 0 || stickY !== 0) {
-                    movedOrTurned = true;
-                }
-
-                if (source.handedness === 'left') {
-                    const forward = new THREE.Vector3();
-                    camera.getWorldDirection(forward);
-                    forward.y = 0;
-                    forward.normalize();
-
-                    const right = new THREE.Vector3().crossVectors(forward, new THREE.Vector3(0, 1, 0)).normalize();
-
-                    if (stickY !== 0) {
-                        playerRig.position.addScaledVector(forward, -stickY * moveSpeed * delta);
-                    }
-                    if (stickX !== 0) {
-                        playerRig.position.addScaledVector(right, stickX * moveSpeed * delta);
-                    }
-                } else if (source.handedness === 'right') {
-                    if (stickX !== 0) {
-                        playerRig.rotation.y -= stickX * turnSpeed * delta;
-                    }
-                }
-            }
-
-            if (movedOrTurned) {
-                cancelViewTransition();
-                applyMovementBoundsAndCollisions();
-            }
-        }
 
         renderer.setAnimationLoop(() => {
             const delta = clock.getDelta();
@@ -1521,10 +1399,6 @@
                     viewTransition.active = false;
                 }
             } else {
-                if (renderer.xr.isPresenting) {
-                    handleVRControllers(delta);
-                }
-
                 if (moveState.left) playerRig.rotation.y += turnSpeed * delta;
                 if (moveState.right) playerRig.rotation.y -= turnSpeed * delta;
 
@@ -1536,7 +1410,20 @@
 
                     const sign = moveState.forward ? 1 : -1;
                     playerRig.position.addScaledVector(dir, sign * moveSpeed * delta);
-                    applyMovementBoundsAndCollisions();
+
+                    playerRig.position.x = Math.max(-boundaryLimit, Math.min(boundaryLimit, playerRig.position.x));
+                    playerRig.position.z = Math.max(-boundaryLimit, Math.min(boundaryLimit, playerRig.position.z));
+
+                    for (const col of colliders) {
+                        const dx = playerRig.position.x - col.x;
+                        const dz = playerRig.position.z - col.z;
+                        const dist = Math.hypot(dx, dz);
+                        if (dist < col.radius && dist > 0.001) {
+                            const overlap = col.radius - dist;
+                            playerRig.position.x += (dx / dist) * overlap;
+                            playerRig.position.z += (dz / dist) * overlap;
+                        }
+                    }
                 }
             }
 
