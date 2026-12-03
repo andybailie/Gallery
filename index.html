@@ -867,15 +867,15 @@
                 stationGroup.add(nextArrowMesh);
 
                 const plaqueGroup = new THREE.Group();
-                plaqueGroup.position.set(1.75, 0.18, 0);
+                plaqueGroup.position.set(1.75, 0, 0); // Aligned vertically (y = 0) with the picture frame
 
-                const plaqueBackingGeo = new THREE.BoxGeometry(2.68, 3.48, 0.04);
+                const plaqueBackingGeo = new THREE.BoxGeometry(2.68, 3.53, 0.04); // Matches picture frame outer height (3.53)
                 const plaqueBacking = new THREE.Mesh(plaqueBackingGeo, plainWoodMat);
                 plaqueBacking.position.z = 0.01;
                 plaqueGroup.add(plaqueBacking);
 
                 const textTex = createTextTexture(item.text);
-                const plaqueGeo = new THREE.PlaneGeometry(2.58, 3.38);
+                const plaqueGeo = new THREE.PlaneGeometry(2.58, 3.43); // Keeps the same 0.05 border all around
                 const plaqueMat = new THREE.MeshBasicMaterial({ map: textTex });
                 const plaqueMesh = new THREE.Mesh(plaqueGeo, plaqueMat);
                 plaqueMesh.position.z = 0.035;
@@ -883,7 +883,7 @@
                 stationGroup.add(plaqueGroup);
 
                 const btnGroup = new THREE.Group();
-                btnGroup.position.set(1.75, -1.86, 0.04);
+                btnGroup.position.set(1.75, -2.0, 0.04);
 
                 const btnFaceGeo = new THREE.PlaneGeometry(1.6, 0.38);
                 const btnFaceMat = new THREE.MeshBasicMaterial({ map: btnTexIdle, transparent: true });
